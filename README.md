@@ -76,7 +76,7 @@ The initial focus is on understanding existing scheduling algorithms, distribute
 
 ## Supervisor
 
-**Prof. Sergey M. Avdoshin**  
+**Prof. Sergey M. Avdoshin** 
 HSE University, MIEM School of Computer Engineering  
 Moscow, Russia
 
